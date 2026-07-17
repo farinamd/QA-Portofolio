@@ -12,7 +12,7 @@ I enjoy digging into how an application actually works before testing it — und
 
 While I have not yet worked professionally as a QA Engineer, I have built practical testing experience through independent and university-based projects.
 
-This includes designing and executing manual test cases, performing Functional Testing and User Acceptance Testing (UAT) across multiple user roles, testing REST APIs with Postman using automated assertions, validating data consistency at the database level with SQL, and documenting all testing work in a structured, reproducible format using Excel and Markdown.
+This includes designing and executing manual test cases, performing Functional Testing and User Acceptance Testing (UAT) across multiple user roles, testing REST APIs with Postman, validating data consistency at the database level with SQL, and documenting all testing work in a structured, reproducible format using Excel and Markdown.
 
 Through these projects, I've developed analytical thinking, attention to detail, and the habit of tracing symptoms back to root causes rather than reporting bugs in isolation. I'm continuously taking on new projects to deepen my understanding of testing practices used in real development environments.
 
